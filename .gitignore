@@ -1,0 +1,14 @@
+# Virtual env
+.venv/
+__pycache__/
+*.pyc
+
+# State
+state/
+
+# Temp files
+/tmp/
+*.log
+
+# System
+.DS_Store
